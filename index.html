@@ -294,6 +294,8 @@ h2 { font-family: 'Libre Baskerville', serif; font-size: clamp(24px, 3.5vw, 38px
 
 /* ── REGISTER ── */
 .register-section { background: var(--brick); }
+.rent-section { background: var(--green); }
+.rent-section .register-inner .lead a { color:#fff; }
 .register-inner { max-width: 580px; margin: 0 auto; text-align: center; }
 .register-inner h2 { color: #fff; margin: 0 auto 14px; text-align: center; max-width: none; }
 .register-inner .section-label { color: rgba(255,255,255,0.55); }
@@ -541,6 +543,7 @@ nav { background: var(--white); border-bottom: 1px solid var(--border); }
     <li><a href="#about" onclick="closeMenu()">About</a></li>
     <li><a href="#raised" onclick="closeMenu()">Raised So Far</a></li>
     <li><a href="#property" onclick="closeMenu()">The Properties</a></li>
+    <li><a href="#rent" onclick="closeMenu()">Rent a Unit</a></li>
     <li><a href="#howitworks" onclick="closeMenu()">How It Works</a></li>
     <li><a href="#founders" onclick="closeMenu()">The Team</a></li>
     <li><a href="#legacy" onclick="closeMenu()">Legacy</a></li>
@@ -814,6 +817,19 @@ document.getElementById('hamburger').addEventListener('click', function() {
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- RENT A UNIT -->
+<section class="register-section rent-section" id="rent">
+  <div class="register-inner">
+    <p class="section-label">Prospective tenants</p>
+    <h2>Rent a unit on the High Street</h2>
+    <p class="lead">We are inviting applications from independent businesses and organisations that want to trade from our units, starting with 6 High Street (Watlington Arcade). The application form takes about ten minutes. We do not ask for financial details at this stage.</p>
+    <div style="margin-bottom:8px">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSedXOrpJxsrms01a3wLy_h67Hlrh4tJi9AlveAuYC_f8rnKgw/viewform" target="_blank" rel="noopener" class="btn-primary" style="font-size:16px;padding:16px 36px;display:inline-block">Apply to rent a unit →</a>
+    </div>
+    <p class="form-note">Opens a Google Form in a new tab. Your application is seen only by the Management Committee. See our <a href="privacy.html" style="color:inherit">privacy notice</a>.</p>
   </div>
 </section>
 
